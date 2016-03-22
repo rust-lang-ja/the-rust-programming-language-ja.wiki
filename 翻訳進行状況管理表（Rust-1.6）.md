@@ -18,7 +18,7 @@
 | **3** | [**Rustを学ぶ**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/learn-rust.html) | 翻訳済み | 14 | 0.07% |
 | 3.1  | [数当てゲーム](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/guessing-game.html) | 翻訳済み | 1,275 | 6.50% |
 | 3.2  | [食事する哲学者](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/dining-philosophers.html) | 翻訳済み | 723 | 3.69% |
-| 3.3  | 他言語と共存する | **未訳** （1.7で削除されたため） | 344 | 1.75% |
+| 3.3  | 他言語と共存する | **未訳**<br/>（1.7で削除） | 344 | 1.75% |
 | **4** | [**シンタックスとセマンティクス**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/syntax-and-semantics.html) | 翻訳済み | 14 | 0.07% |
 | 4.1  | [変数束縛](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/variable-bindings.html) | 翻訳済み | 252 | 1.29% |
 | 4.2  | [関数](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/functions.html) | 翻訳済み |  310 | 1.58% |
