@@ -1,6 +1,6 @@
 **進捗率**
 
-- 現在の翻訳完了率は **86.7%** です。
+- 現在の翻訳完了率は **87.2%** です。
 - 完了率は原文の行数 `wc -l` に基づいて算出されています。
 
 
@@ -18,7 +18,7 @@
 | **3** | [**Rustを学ぶ**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/learn-rust.html) | 翻訳済み | 14 | 0.07% |
 | 3.1  | [数当てゲーム](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/guessing-game.html) | 翻訳済み | 1,275 | 6.50% |
 | 3.2  | [食事する哲学者](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/dining-philosophers.html) | 翻訳済み | 723 | 3.69% |
-| 3.3  | 他言語と共存する | [WIP #104](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/104) | 344 | 1.75% |
+| 3.3  | 他言語と共存する | **未訳** （1.7で削除されたため） | 344 | 1.75% |
 | **4** | [**シンタックスとセマンティクス**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/syntax-and-semantics.html) | 翻訳済み | 14 | 0.07% |
 | 4.1  | [変数束縛](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/variable-bindings.html) | 翻訳済み | 252 | 1.29% |
 | 4.2  | [関数](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/functions.html) | 翻訳済み |  310 | 1.58% |
@@ -81,7 +81,7 @@
 | 6.9  | [スライスパターン](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/slice-patterns.html) | 翻訳済み | 42 | 0.21% |
 | 6.10 | [関連定数](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/associated-constants.html) | 翻訳済み | 79 | 0.40% |
 | 6.11 | [カスタムアロケータ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/custom-allocators.html) | 翻訳済み | 171 | 0.87% |
-| **7** | **用語集** ([glossary.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/glossary.md)) | **未訳** | 94 | 0.48% |
+| **7** | [**用語集**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/glossary.html) | 翻訳済み | 94 | 0.48% |
 | **8** | **構文の索引** ([syntax-index.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/syntax-index.md)) | **未訳** | 238 | 1.21% |
 | **9** | **関係書目** ([bibliography.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/bibliography.md)) | **未訳** | 82 | 0.42% |
 |       | **合計** | | 19,610 | 100.00% |
