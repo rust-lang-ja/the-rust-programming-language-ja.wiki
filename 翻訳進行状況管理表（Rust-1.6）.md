@@ -72,7 +72,7 @@
 | **6** | [**Nightly Rust**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/nightly-rust.html) | 翻訳済み | 99 | 0.50% |
 | 6.1  | コンパイラプラグイン<br/>([compiler-plugins.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/compiler-plugins.md)) | **未訳** | 264 | 1.35% |
 | 6.2  | [インラインアセンブリ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/inline-assembly.html) | 翻訳済み | 177 | 0.90% |
-| 6.3  | No stdlib ([no-stdlib.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/no-stdlib.md)) | **未訳** | 86 | 0.44% |
+| 6.3  | No stdlib | [WIP #121](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/121) | 86 | 0.44% |
 | 6.4  | [Intrinsic](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/intrinsics.html) | 翻訳済み |25 | 0.13% |
 | 6.5  | Lang Items ([lang-items.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/lang-items.md)) | **未訳** | 81 | 0.41% |
 | 6.6  | [高度なリンキング](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/advanced-linking.html) | 翻訳済み | 145 | 0.74% |
