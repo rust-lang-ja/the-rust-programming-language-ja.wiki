@@ -83,5 +83,5 @@
 | 6.11 | [カスタムアロケータ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/custom-allocators.html) | 翻訳済み | 171 | 0.87% |
 | **7** | [**用語集**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/glossary.html) | 翻訳済み | 94 | 0.48% |
 | **8** | **構文の索引** ([syntax-index.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/syntax-index.md)) | **未訳** | 238 | 1.21% |
-| **9** | [**関係書目**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/bibliography.html) | **未訳** | 82 | 0.42% |
+| **9** | [**関係書目**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/bibliography.html) | 翻訳済み | 82 | 0.42% |
 |       | **合計** | | 19,610 | 100.00% |
