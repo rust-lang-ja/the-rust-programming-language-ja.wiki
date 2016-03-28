@@ -1,6 +1,6 @@
 **進捗率**
 
-- 現在の翻訳完了率は **88.0%** です。
+- 現在の翻訳完了率は **89.34%** です。
 - 完了率は原文の行数 `wc -l` に基づいて算出されています。
 
 
@@ -70,7 +70,7 @@
 | 5.11 | [リリースチャネル](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/release-channels.html) | 翻訳済み | 68 | 0.35% |
 | 5.12 | [標準ライブラリ無しでRustを使う](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/using-rust-without-the-standard-library.html) | 翻訳済み | 41 | 0.21% |
 | **6** | [**Nightly Rust**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/nightly-rust.html) | 翻訳済み | 99 | 0.50% |
-| 6.1  | コンパイラプラグイン | [WIP #124](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/124) | 264 | 1.35% |
+| 6.1  | [コンパイラプラグイン](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/compiler-plugins.html) | 翻訳済み | 264 | 1.35% |
 | 6.2  | [インラインアセンブリ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/inline-assembly.html) | 翻訳済み | 177 | 0.90% |
 | 6.3  | [No stdlib](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/no-stdlib.html) | 翻訳済み | 86 | 0.44% |
 | 6.4  | [Intrinsic](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/intrinsics.html) | 翻訳済み |25 | 0.13% |
