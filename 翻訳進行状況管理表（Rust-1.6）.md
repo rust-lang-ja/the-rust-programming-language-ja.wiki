@@ -1,6 +1,6 @@
 **進捗率**
 
-- 現在の翻訳完了率は **89.34%** です。
+- 現在の翻訳完了率は **91.1%** です。
 - 完了率は原文の行数 `wc -l` に基づいて算出されています。
 
 
@@ -41,7 +41,7 @@
 | 4.19 | [トレイト](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/traits.html) | 翻訳済み | 523 | 2.67% |
 | 4.20 | [Drop](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/drop.html) | 翻訳済み | 67 | 0.34% |
 | 4.21 | [if let](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/if-let.html) | 翻訳済み | 82 | 0.42% |
-| 4.22 | トレイトオブジェクト | [WIP #88](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/88) | 340 | 1.73% |
+| 4.22 | [トレイトオブジェクト](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/trait-objects.html) | 翻訳済み | 340 | 1.73% |
 | 4.23 | [クロージャ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/closures.html) | 翻訳済み | 506 | 2.58% |
 | 4.24 | [共通の関数呼出構文](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/ufcs.html) | 翻訳済み | 136 | 0.69% |
 | 4.25 | クレートとモジュール<br/>([crates-and-modules.md](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/1.6/ja/book/crates-and-modules.md)) | **未訳** | 588 | 3.00% |
