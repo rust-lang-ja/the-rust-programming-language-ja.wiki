@@ -1,6 +1,6 @@
 **進捗率**
 
-- 現在の翻訳完了率は **92.7%** です。
+- 現在の翻訳完了率は **95.7%** です。
 - 完了率は原文の行数 `wc -l` に基づいて算出されています。
 - Rust 1.7で削除された「3.3. 他言語と共存する」は、完了率の計算から除外されています。
 
@@ -58,7 +58,7 @@
 | 4.35 | [生ポインタ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/raw-pointers.html) | 翻訳済み | 121 | 0.63% |
 | 4.36 | [`unsafe`](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/unsafe.html) | 翻訳済み | 142 | 0.74% |
 | **5** | [**Effective Rust**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/effective-rust.html) | 翻訳済み | 15 | 0.08% |
-| 5.1  | スタックとヒープ | [WIP #102](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/102) | 580 | 3.01% |
+| 5.1  | [スタックとヒープ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/the-stack-and-the-heap.html) | 翻訳済み | 580 | 3.01% |
 | 5.2  | [テスト](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/testing.html) | 翻訳済み | 510 | 2.65% |
 | 5.3  | [条件付きコンパイル](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/conditional-compilation.html) | 翻訳済み | 93 | 0.48% |
 | 5.4  | [ドキュメント](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/documentation.html) | 翻訳済み | 660 | 3.43% |
