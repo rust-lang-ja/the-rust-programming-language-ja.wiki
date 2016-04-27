@@ -1,6 +1,6 @@
 **進捗率**
 
-- 現在の翻訳完了率は **95.7%** です。
+- 現在の翻訳完了率は **96.95%** です。
 - 完了率は原文の行数 `wc -l` に基づいて算出されています。
 - Rust 1.7で削除された「3.3. 他言語と共存する」は、完了率の計算から除外されています。
 
@@ -83,6 +83,6 @@
 | 6.10 | [関連定数](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/associated-constants.html) | 翻訳済み | 79 | 0.41% |
 | 6.11 | [カスタムアロケータ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/custom-allocators.html) | 翻訳済み | 171 | 0.89% |
 | **7** | [**用語集**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/glossary.html) | 翻訳済み | 94 | 0.49% |
-| **8** | **構文の索引** | [WIP #130](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/130) | 238 | 1.24% |
+| **8** | [**構文の索引**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/syntax-index.html) | 翻訳済み | 238 | 1.24% |
 | **9** | [**関係書目**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/bibliography.html) | 翻訳済み | 82 | 0.43% |
 |       | **合計** | | 19,266 | 100.00% |
