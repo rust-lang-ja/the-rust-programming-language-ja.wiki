@@ -45,7 +45,7 @@
 | 4.22 | [トレイトオブジェクト](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/trait-objects.html) | 翻訳済み | 340 | 1.76% |
 | 4.23 | [クロージャ](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/closures.html) | 翻訳済み | 506 | 2.63% |
 | 4.24 | [共通の関数呼出構文](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/ufcs.html) | 翻訳済み | 136 | 0.71% |
-| 4.25 | クレートとモジュール | [WIP #129](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/129) | 588 | 3.05% |
+| 4.25 | クレートとモジュール | [レビュー中 #129](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/129) | 588 | 3.05% |
 | 4.26 | [`const`と`static`](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/const-and-static.html) | 翻訳済み | 83 | 0.43% |
 | 4.27 | [アトリビュート](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/attributes.html) | 翻訳済み | 70 | 0.36% |
 | 4.28 | [`type`エイリアス](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.6/book/type-aliases.html) | 翻訳済み | 78 | 0.40% |
