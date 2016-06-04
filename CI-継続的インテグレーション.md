@@ -57,7 +57,7 @@ gh-pagesへの自動push機能は、後日、追加する予定。
 
 ### wercker
 
-2016年6月時点で [wercker](https://wercker.com) も試用したが、不便な点があり、採用を見送った（[詳細]()）
+2016年6月時点で [wercker](https://wercker.com) も試用したが、不便な点があり、採用を見送った（[詳細](https://github.com/rust-lang-ja/the-rust-programming-language-ja/issues/7#issuecomment-223641691)）
 
 **良い点**：
 
