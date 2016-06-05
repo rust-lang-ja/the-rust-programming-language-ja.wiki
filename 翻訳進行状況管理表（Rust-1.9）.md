@@ -59,7 +59,7 @@
 |  5.9  | FFI | 要アップデート
 |  5.10 | BorrowとAsRef borrow-and-asref | 要アップデート
 |  5.11 | リリースチャネル release-channels | 要アップデート
-|  5.12 | 標準ライブラリ無しで Rustを使うusing-rust-without-the-standard-library
+|  5.12 | 標準ライブラリ無しで Rustを使う using-rust-without-the-standard-library | 要アップデート
 | **6** | **Nightly Rust** | 要アップデート
 |  6.1  | コンパイラプラグイン compiler-plugins | 要アップデート
 |  6.2  | インラインアセンブリ inline-assembly | 要アップデート
