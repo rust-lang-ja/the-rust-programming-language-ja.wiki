@@ -37,6 +37,8 @@ CircleCIの無料プランを利用している。
 
 ## 設定ファイルなど
 
+### circle.yml と tools/circleci/setup-rust.sh
+
 CIの設定は、[circle.yml](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/circle.yml) に書かれている。また、[tools/circleci/setup-rust.sh](https://github.com/rust-lang-ja/the-rust-programming-language-ja/blob/master/tools/circleci/setup-rust.sh) も使用している。
 
 **全体の流れ**
@@ -52,6 +54,18 @@ CIの設定は、[circle.yml](https://github.com/rust-lang-ja/the-rust-programmi
 - 成果物（HTML）の保存
 
 gh-pagesへの自動push機能は、後日、追加する予定。
+
+### GitHubへのpush
+
+GitHubのリポジトリにpushするためには、User Keyの登録が必要。User KeyはGitHubアカウントに紐付けられ、writeアクセスを持つ。現在は、[@tatsuya6502](https://github.com/tatsuya6502)に紐付けたキーを使用している。
+
+**設定方法**
+
+1. CircleCIのプロジェクトページ https://circleci.com/gh/rust-lang-ja/the-rust-programming-language-ja を開く
+2. Project Settingsリンクをクリックする
+3. メニューから、Permissions → Checkout SSH Keysを選択する
+4. （初回のみ）Add user keyのところにあるAuthorize w/GitHubボタンを押す。すると、GitHubのページに遷移し、自分のGitHubアカウントのPublic SSH KeysへのAdminアクセスを追加することについて、承認を求められる。Authorize applicationボタンを押して承認する。成功すると、CircleCIのページに戻る
+5. Add user keyのところにあるCreate and add <ユーザー名> user keyボタンを押す。すると、ページ一番上のキーの一覧に、<ユーザー名> user keyが追加され、選択された状態になる。これで設定OK
 
 ## 他のCIサービスなど
 
