@@ -55,9 +55,20 @@ CIの設定は、[circle.yml](https://github.com/rust-lang-ja/the-rust-programmi
 
 gh-pagesへの自動push機能は、後日、追加する予定。
 
-### GitHubへのpush
 
-GitHubのリポジトリにpushするためには、User Keyの登録が必要。User KeyはGitHubアカウントに紐付けられ、writeアクセスを持つ。現在は、[@tatsuya6502](https://github.com/tatsuya6502)に紐付けたキーを使用している。
+### GitHubへの自動push
+
+PRのマージなどで、masterを含むgitブランチにcommitが追加されると、CIが起動される。masterブランチのCIに限り、生成したHTMLを、masterブランチとgh-pagesブランチに対して自動的にcommitし、pushする。
+
+**重要：自動commit時のCIのスキップ**
+
+CIからgit commit + pushする際、そのcommitによって次のCIが起動しないよう、スキップさせることができる。本リポジトリの場合、masterブランチのCIでは、master自身とgh-pagesへpushするが、その際、両方のブランチでCIが起動しないようにする必要がある。そうしないと、masterではCIが無限ループしてしまい、gh-pagesでは、CIが不要なのに実行されて、CIの利用時間を無駄に消費してしまう。
+
+CIのスキップは、コミットメッセージに `[ci skip]` などと書くことで実現できる。（[詳細](https://circleci.com/docs/skip-a-build/)）
+
+### GitHub User Key
+
+GitHubのリポジトリにpushするためには、user keyの登録が必要。User KeyはGitHubアカウントに紐付けられ、writeアクセスを持つ。現在は、[@tatsuya6502](https://github.com/tatsuya6502)に紐付けたキーを使用している。
 
 **設定方法**
 
