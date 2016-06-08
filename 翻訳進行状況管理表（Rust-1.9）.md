@@ -9,7 +9,7 @@
 |:-----|:-------------|:---------:|
 | **1** | [**Introduction**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.9/book/README.html) | 翻訳済み
 | **2** | **はじめる** getting-started | [WIP #150](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/150)
-| **3** | チュートリアル：数当てゲーム guessing-game | **要アップデート**
+| **3** | チュートリアル：数当てゲーム guessing-game | [WIP #152](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/152)
 | **4** | **シンタックスとセマンティクス** syntax-and-semantics | **要アップデート**
 |  4.1  | 変数束縛 variable-bindings | **要アップデート**
 |  4.2  | 関数 functions | **要アップデート**
