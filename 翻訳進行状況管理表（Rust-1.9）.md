@@ -15,7 +15,7 @@
 |  4.2  | 関数 functions | **要アップデート**
 |  4.3  | プリミティブ型 primitive-types | **要アップデート**
 |  4.4  | コメント comments | 1.6から変更なし
-|  4.5  | if | **要アップデート**
+|  4.5  | if | [WIP #156](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/156)
 |  4.6  | ループ loops | **要アップデート**
 |  4.7  | ベクタ vectors | **要アップデート**
 |  4.8  | 所有権 ownership | **要アップデート**
