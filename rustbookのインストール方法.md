@@ -1,11 +1,12 @@
-The Rust Programming Language の HTML を生成するには、rustbook コマンドが必要です。
+公式マニュアル The Rust Programming Language や The Rustonomicon の HTML を生成するには、rustbook コマンドが必要です。
 このページでは、rustbook コマンドのインストール方法を説明します。
 
 ## ソースコードの置き場所
 
 rustbook コマンドのソースコードは [Rust のメインリポジトリ内にあります](https://github.com/rust-lang/rust/tree/master/src/tools/rustbook)。
 しかし、そのリポジトリを clone して、そこから rustbook をビルドするのはかなり面倒です。
-なぜなら、LLVM と rustc 自体のビルドから始めないといけないので、マシンの性能にもよりますが、ビルドが終わるまで、およそ１時間から２時間かかります。
+なぜなら、LLVM と rustc 自体のビルドから始めないといけないからです。
+マシンの性能にもよりますが、ビルドが終わるまで、およそ１時間から２時間かかります。
 
 そこで、関連するソースコードだけをコピーしたリポジトリを用意しました。
 
@@ -14,8 +15,9 @@ rustbook コマンドのソースコードは [Rust のメインリポジトリ�
 これを使うと、nightly 版の Rust と cargo があれば、すぐにインストールできます。
 
 なお、Crates.io に [rustbook](https://crates.io/crates/rustbook) クレートがありますが、そちらはもうメンテナンスされていないようですので、使わないで下さい。
-2016年6月現在、コンパイルエラーでビルドできなくなっています。
+2016年6月現在、コンパイルエラーでビルドできなくなっています。（PR はだいぶ前に送りました）
 
+Rust プロジェクトの方針により、[今後は rustbook から mdbook へ移行していく](https://github.com/rust-lang/rust/issues/34332) そうです。
 
 ## 推奨する方法：rustup-rs でインストール・実行する
 
