@@ -8,15 +8,15 @@
 |  章   | 和訳タイトル  | 翻訳状況 |
 |:-----|:-------------|:---------:|
 | **1** | [**Introduction**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.9/book/README.html) | 翻訳済み
-| **2** | **はじめる** getting-started | [WIP #150](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/150)
+| **2** | **はじめる** getting-started | 翻訳済み
 | **3** | チュートリアル：数当てゲーム guessing-game | [WIP #152](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/152)
 | **4** | **シンタックスとセマンティクス** syntax-and-semantics | **要アップデート**
 |  4.1  | 変数束縛 variable-bindings | **要アップデート**
 |  4.2  | 関数 functions | **要アップデート**
 |  4.3  | プリミティブ型 primitive-types | **要アップデート**
 |  4.4  | コメント comments | 1.6から変更なし
-|  4.5  | if | [WIP #156](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/156)
-|  4.6  | ループ loops | **要アップデート**
+|  4.5  | if | 翻訳済み
+|  4.6  | ループ loops | [WIP #160](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/160)
 |  4.7  | ベクタ vectors | **要アップデート**
 |  4.8  | 所有権 ownership | **要アップデート**
 |  4.9  | 参照と借用 references-and-borrowing | **要アップデート**
