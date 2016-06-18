@@ -22,11 +22,13 @@ Rust プロジェクトの方針により、[今後は rustbook から mdbook �
 ## 推奨する方法：rustup-rs でインストール・実行する
 
 rustbook コマンドをビルドするには、nightly 版の Rust が必要です。
-rustup コマンドを使用するのがおすすめです。
+OS X、Linux、*BSD 限定ですが、rustup コマンドを使用するのがおすすめです。
 
 ### rustup-rs を使って nightly 版の Rust をインストールする
 
-まず、https://www.rustup.rs/ の手順に従って、rustup をインストールして下さい。なおその際、stable 版の Rust もインストールされますが、rustbook をビルドするだけなら stable 版は不要です。nightly 版だけをインストールしたい場合は、rustup-rs の [README]() を参照してください。
+まず、https://www.rustup.rs/ の手順に従って、rustup をインストールしてください。
+
+なおその際、stable 版の Rust もインストールされますが、rustbook をビルドするだけなら stable 版は不要です。もし nightly 版だけをインストールしたいのなら、[Rust のダウンロードページ](https://www.rust-lang.org/downloads.html)に書かれているコマンドを使ってください。
 
 rustup がインストールできたら、nightly 版の Rust をインストールします。ターミナルから以下のコマンドを入力してください。
 
@@ -63,7 +65,7 @@ The <command> must be one of:
 
 このコマンドを毎回入力するのは面倒なので、shell にコマンドエイリアスを設定するといいかもしれません。
 
-なお、rustbook は nightly 版 Rust の動的ライブラリに依存してるので、rustbook のバイナリだけを他の環境にコピーしても実行できません。
+なお、rustbook は nightly 版 Rust の動的ライブラリに依存しているので、rustbook のバイナリだけを他の環境にコピーしても実行できません。
 Rust の環境をキープしておく必要があります。
 
 
