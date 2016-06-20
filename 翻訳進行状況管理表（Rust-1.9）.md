@@ -18,9 +18,9 @@
 |  4.5  | if | 翻訳済み
 |  4.6  | ループ loops | [WIP #160](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/160)
 |  4.7  | ベクタ vectors | **要アップデート**
-|  4.8  | 所有権 ownership | **要アップデート**
-|  4.9  | 参照と借用 references-and-borrowing | **要アップデート**
-|  4.10 | ライフタイム lifetimes | **要アップデート**
+|  4.8  | 所有権 ownership | [WIP #165](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/165)
+|  4.9  | 参照と借用 references-and-borrowing | [WIP #166](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/166)
+|  4.10 | ライフタイム lifetimes | [WIP #167](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/167)
 |  4.11 | ミュータビリティ mutability | 1.6から変更なし
 |  4.12 | 構造体 structs | **要アップデート**
 |  4.13 | 列挙型 enums | **要アップデート**
