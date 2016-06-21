@@ -9,11 +9,11 @@
 |:-----|:-------------|:---------:|
 | **1** | [**Introduction**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.9/book/README.html) | 翻訳済み
 | **2** | **はじめる** getting-started | 翻訳済み
-| **3** | チュートリアル：数当てゲーム guessing-game | [レビュー中 #152](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/152)
-| **4** | **シンタックスとセマンティクス** syntax-and-semantics | [レビュー中 #161](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/161)
+| **3** | チュートリアル：数当てゲーム guessing-game | 翻訳済み
+| **4** | **シンタックスとセマンティクス** syntax-and-semantics | 翻訳済み
 |  4.1  | 変数束縛 variable-bindings | [レビュー中 #162](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/162)
-|  4.2  | 関数 functions | [レビュー中 #163](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/163)
-|  4.3  | プリミティブ型 primitive-types | [レビュー中 #164](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/164)
+|  4.2  | 関数 functions | 翻訳済み
+|  4.3  | プリミティブ型 primitive-types
 |  4.4  | コメント comments | 1.6から変更なし
 |  4.5  | if | 翻訳済み
 |  4.6  | ループ loops | [WIP #160](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/160)
