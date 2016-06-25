@@ -30,13 +30,13 @@
 |  4.17 | 文字列 strings [-3 +8] | **要アップデート**
 |  4.18 | ジェネリクス generics [-2 +2] | [WIP #175](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/175)
 |  4.19 | トレイト traits [-9 +14] | **要アップデート**
-|  4.20 | Drop [-1 +1] | [レビュー中 #169](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/169)
+|  4.20 | Drop | 翻訳済み
 |  4.21 | if let | 1.6から変更なし
 |  4.22 | トレイトオブジェクト trait-objects [-1 +1] | [WIP #176](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/176)
 |  4.23 | クロージャ closures [-8 +7] | **要アップデート**
 |  4.24 | 共通の関数呼出構文 ufcs | 1.6から変更なし
 |  4.25 | クレートとモジュール crates-and-modules [-15 +22] | **要アップデート**
-|  4.26 | `const`と`static` [-4 +4] const-and-static| [レビュー中 #170](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/170)
+|  4.26 | `const`と`static` const-and-static| 翻訳済み
 |  4.27 | アトリビュート attributes | 1.6から変更なし
 |  4.28 | `type`エイリアス type-aliases | 1.6から変更なし
 |  4.29 | 型間のキャスト casting-between-types [-8 +1] | **要アップデート**
@@ -47,7 +47,7 @@
 |  4.34 | マクロ macros [-14 +15] | **要アップデート**
 |  4.35 | 生ポインタ raw-pointers | 1.6から変更なし
 |  4.36 | `unsafe` [-4 +4] | [WIP #180](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/180)
-| **5** | **Effective Rust** [-1 +1] | [レビュー中 #171](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/171)
+| **5** | **Effective Rust** | 翻訳済み
 |  5.1  | スタックとヒープ the-stack-and-the-heap [-27 +28] | **要アップデート**
 |  5.2  | テスト testing [-5 +13] | **要アップデート**
 |  5.3  | 条件付きコンパイル conditional-compilation | 1.6から変更なし
