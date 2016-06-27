@@ -7,7 +7,7 @@
 
 |  章   | 和訳タイトル  | 翻訳状況 |
 |:-----|:-------------|:---------:|
-| **1** | [**Introduction**](https://rust-lang-ja.github.io/the-rust-programming-language-ja/1.9/book/README.html) | 翻訳済み
+| **1** | **Introduction** | 翻訳済み
 | **2** | **はじめる** getting-started | 翻訳済み
 | **3** | チュートリアル：数当てゲーム guessing-game | 翻訳済み
 | **4** | **シンタックスとセマンティクス** syntax-and-semantics | 翻訳済み
@@ -16,14 +16,14 @@
 |  4.3  | プリミティブ型 primitive-types | 翻訳済み
 |  4.4  | コメント comments | 1.6から変更なし
 |  4.5  | if | 翻訳済み
-|  4.6  | ループ loops | [WIP #160](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/160)
+|  4.6  | ループ loops | 翻訳済み
 |  4.7  | ベクタ vectors [-4 +55] | [WIP #168](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/168)
 |  4.8  | 所有権 ownership | 翻訳済み
 |  4.9  | 参照と借用 references-and-borrowing | 翻訳済み
 |  4.10 | ライフタイム lifetimes | 翻訳済み
 |  4.11 | ミュータビリティ mutability | 1.6から変更なし
 |  4.12 | 構造体 structs [-23 +45] | [WIP #163](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/173)
-|  4.13 | 列挙型 enums [-9 +8] | **要アップデート**
+|  4.13 | 列挙型 enums [-9 +8] | [WIP #186](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/186)
 |  4.14 | マッチ match [-13 +13] | **要アップデート**
 |  4.15 | パターン patterns [-10 +33] | **要アップデート**
 |  4.16 | メソッド構文 method-syntax [-4 +4] | [WIP #174](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/174)
@@ -74,7 +74,7 @@
 |  6.11 | カスタムアロケータ custom-allocators [-2 +2] | [WIP #185](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/185)
 | **7** | **用語集** glossary | 1.6から変更なし
 | **8** | **構文の索引** syntax-index [-20 +29] | **要アップデート**
-| **9** | **関係書目** bibliography [-1 +2] | [レビュー中 #172](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/172)
+| **9** | **関係書目** bibliography [-1 +2] | 翻訳済み
 
 **メモ**
 - 削除行数：`egrep -c '^-[^-]' *.md`
