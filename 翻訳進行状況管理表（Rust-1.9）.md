@@ -63,7 +63,7 @@
 | **6** | **Nightly Rust** [-2 +2] | [WIP #183](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/183)
 |  6.1  | コンパイラプラグイン compiler-plugins [-32 +19] | **要アップデート**
 |  6.2  | インラインアセンブリ inline-assembly [-2 +1] | [WIP #184](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/184)
-|  6.3  | No stdlib [-9 +9] | **要アップデート**
+|  6.3  | No stdlib [-9 +9] | [WIP #190](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/190)
 |  6.4  | Intrinsic | 1.6から変更なし
 |  6.5  | 言語アイテム lang-items [-0 +4] | [レビュー中 #189](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/189)
 |  6.6  | 高度なリンキング advanced-linking | 1.6から変更なし
