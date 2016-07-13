@@ -73,7 +73,7 @@
 |  6.10 | 関連定数 associated-constants | 1.6から変更なし
 |  6.11 | カスタムアロケータ custom-allocators [-2 +2] | [WIP #185](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/185)
 | **7** | **用語集** glossary | 1.6から変更なし
-| **8** | **構文の索引** syntax-index [-20 +29] | **要アップデート**
+| **8** | **構文の索引** syntax-index [-20 +29] | [レビュー中](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/188)
 | **9** | **関係書目** bibliography [-1 +2] | 翻訳済み
 
 **メモ**
