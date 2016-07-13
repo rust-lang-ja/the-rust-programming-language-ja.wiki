@@ -65,7 +65,7 @@
 |  6.2  | インラインアセンブリ inline-assembly [-2 +1] | [WIP #184](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/184)
 |  6.3  | No stdlib [-9 +9] | **要アップデート**
 |  6.4  | Intrinsic | 1.6から変更なし
-|  6.5  | 言語アイテム lang-items [-0 +4] | **要アップデート**
+|  6.5  | 言語アイテム lang-items [-0 +4] | [レビュー中 #189](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/189)
 |  6.6  | 高度なリンキング advanced-linking | 1.6から変更なし
 |  6.7  | ベンチマークテスト benchmark-tests | 1.6から変更なし
 |  6.8  | Box構文とパターン box-syntax-and-patterns | 1.6から変更なし
@@ -73,7 +73,7 @@
 |  6.10 | 関連定数 associated-constants | 1.6から変更なし
 |  6.11 | カスタムアロケータ custom-allocators [-2 +2] | [WIP #185](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/185)
 | **7** | **用語集** glossary | 1.6から変更なし
-| **8** | **構文の索引** syntax-index [-20 +29] | [レビュー中](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/188)
+| **8** | **構文の索引** syntax-index [-20 +29] | [レビュー中 #188](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/188)
 | **9** | **関係書目** bibliography [-1 +2] | 翻訳済み
 
 **メモ**
