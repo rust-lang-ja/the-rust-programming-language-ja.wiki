@@ -61,7 +61,7 @@
 |  5.11 | リリースチャネル release-channels | 1.6から変更なし
 |  5.12 | 標準ライブラリ無しで Rustを使う using-rust-without-the-standard-library [-2 +2] | [WIP #182](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/182)
 | **6** | **Nightly Rust** [-2 +2] | [WIP #183](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/183)
-|  6.1  | コンパイラプラグイン compiler-plugins [-32 +19] | **要アップデート**
+|  6.1  | コンパイラプラグイン compiler-plugins [-32 +19] | [WIP #191](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/191)
 |  6.2  | インラインアセンブリ inline-assembly [-2 +1] | [WIP #184](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/184)
 |  6.3  | No stdlib [-9 +9] | [WIP #190](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/190)
 |  6.4  | Intrinsic | 1.6から変更なし
