@@ -55,7 +55,7 @@
 |  5.5  | イテレータ iterators [-8 +14] | **要アップデート**
 |  5.6  | 並行性 concurrency [-22 +109] | **要アップデート**
 |  5.7  | エラーハンドリング error-handling [-84 +121] | **要アップデート**
-|  5.8  | 保証を選ぶ choosing-your-guarantees [-6 +5] | **要アップデート**
+|  5.8  | 保証を選ぶ choosing-your-guarantees [-6 +5] | [WIP #192](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/192)
 |  5.9  | FFI [-2 +4] | [WIP #181](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/181)
 |  5.10 | BorrowとAsRef borrow-and-asref | 1.6から変更なし
 |  5.11 | リリースチャネル release-channels | 1.6から変更なし
