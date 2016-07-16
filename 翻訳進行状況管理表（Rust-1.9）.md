@@ -53,7 +53,7 @@
 |  5.3  | 条件付きコンパイル conditional-compilation | 1.6から変更なし
 |  5.4  | ドキュメント documentation [-10 +10] | **要アップデート**
 |  5.5  | イテレータ iterators [-8 +14] | **要アップデート**
-|  5.6  | 並行性 concurrency [-22 +109] | **要アップデート**
+|  5.6  | 並行性 concurrency [-22 +109] | [WIP #196](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/196)
 |  5.7  | エラーハンドリング error-handling [-84 +121] | [WIP #193](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/193)
 |  5.8  | 保証を選ぶ choosing-your-guarantees [-6 +5] | [WIP #192](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/192)
 |  5.9  | FFI [-2 +4] | [WIP #181](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/181)
