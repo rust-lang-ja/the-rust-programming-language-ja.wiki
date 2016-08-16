@@ -29,13 +29,13 @@
 |  4.16 | メソッド構文 method-syntax [-4 +4] | [WIP #174](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/174)
 |  4.17 | 文字列 strings [-3 +8] | **要アップデート**
 |  4.18 | ジェネリクス generics [-2 +2] | [WIP #175](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/175)
-|  4.19 | トレイト traits [-9 +14] | **要アップデート**
+|  4.19 | トレイト traits [-9 +14] | 翻訳済み
 |  4.20 | Drop | 翻訳済み
 |  4.21 | if let | 1.6から変更なし
 |  4.22 | トレイトオブジェクト trait-objects [-1 +1] | [WIP #176](https://github.com/rust-lang-ja/the-rust-programming-language-ja/pull/176)
 |  4.23 | クロージャ closures [-8 +7] | **要アップデート**
 |  4.24 | 共通の関数呼出構文 ufcs | 1.6から変更なし
-|  4.25 | クレートとモジュール crates-and-modules [-15 +22] | **要アップデート**
+|  4.25 | クレートとモジュール crates-and-modules [-15 +22] | 翻訳済み
 |  4.26 | `const`と`static` const-and-static| 翻訳済み
 |  4.27 | アトリビュート attributes | 1.6から変更なし
 |  4.28 | `type`エイリアス type-aliases | 1.6から変更なし
